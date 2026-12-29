@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>麥當勞炎上計時器（非官方）</title>
-  <meta name="description" content="非官方網站：依公開新聞報導，統計台灣麥當勞距離上次輿論爭議過了多久。" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+  <title>台灣麥當勞爭議事件統整（非官方）</title>
+  <meta name="description" content="非官方網站：依公開新聞報導，統整台灣麥當勞歷次爭議事件，並計算距離上次爭議發生的時間。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕒</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+TC:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
@@ -53,20 +53,12 @@
 
     h1 {
       text-align: center;
-      font-size: clamp(1.7rem, 5vw, 2.8rem);
+      font-size: clamp(1.4rem, 5vw, 2.4rem);
+      line-height: 1.4;
       font-weight: 900;
       letter-spacing: .06em;
       margin-bottom: 2rem;
     }
-
-    .tail {
-      text-align: right;
-      font-size: clamp(1.4rem, 4.5vw, 2.3rem);
-      font-weight: 900;
-      letter-spacing: .06em;
-      margin-top: .8rem;
-    }
-    .tail span { color: var(--fire); }
 
     /* ── 計時面板 ── */
     .panel {
@@ -175,7 +167,7 @@
   <div class="notice">非官方網站，與麥當勞公司及其在台經營者無任何關聯，亦未獲其授權或贊助</div>
 
   <main>
-    <h1>台灣麥當勞已經有</h1>
+    <h1>距離台灣麥當勞上次爭議發生<br />已經過了</h1>
 
     <div class="panel">
       <div class="timer-row" role="timer">
@@ -187,16 +179,15 @@
       <p class="total">共計 <span id="total">—</span> 秒</p>
 
       <dl class="info-strip">
-        <div><dt>上次炎上日期</dt><dd class="danger" id="last-date">—</dd></div>
+        <div><dt>上次爭議日期</dt><dd class="danger" id="last-date">—</dd></div>
         <div><dt>上次事件</dt><dd id="last-event">—</dd></div>
         <div><dt>目前狀態</dt><dd id="status">載入中…</dd></div>
       </dl>
     </div>
-    <p class="tail">沒有被<span>炎上</span>了</p>
 
     <section>
-      <h2>歷次炎上事件</h2>
-      <p class="hint">「炎上」指公司或其處理方式受到多家媒體報導的公開批評，不代表公司有違法或過失。清單依可查證的公開報導整理，可能有遺漏。</p>
+      <h2>爭議事件統整</h2>
+      <p class="hint">「爭議事件」指公司或其處理方式受到公開批評，並有多家媒體報導；收錄不代表公司有違法或過失。清單依可查證的公開報導整理，可能有遺漏。</p>
       <div id="incidents"></div>
     </section>
 
@@ -227,8 +218,8 @@
       $('minutes').textContent = pad(Math.floor(s % 3600 / 60));
       $('seconds').textContent = pad(s % 60);
       $('total').textContent = s.toLocaleString('zh-TW');
-      const [cls, text] = days <= 3 ? ['danger', '🔥 炎上中']
-        : days <= 14 ? ['warning', '△ 餘波盪漾'] : ['safe', '✓ 平安無事'];
+      const [cls, text] = days <= 3 ? ['danger', '近日有爭議事件']
+        : days <= 14 ? ['warning', '近兩週有爭議事件'] : ['safe', '近兩週無新增爭議'];
       $('status').className = cls;
       $('status').textContent = text;
     }
