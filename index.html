@@ -53,7 +53,8 @@
 
     h1 {
       text-align: center;
-      font-size: clamp(1.4rem, 5vw, 2.4rem);
+      font-size: min(2.4rem, calc((100vw - 2.5rem) / 19));   /* 17 字 + 字距，任何寬度都維持一行 */
+      white-space: nowrap;
       line-height: 1.4;
       font-weight: 900;
       letter-spacing: .06em;
@@ -167,7 +168,7 @@
   <div class="notice">非官方網站，與麥當勞公司及其在台經營者無任何關聯，亦未獲其授權或贊助</div>
 
   <main>
-    <h1>距離台灣麥當勞上次爭議發生<br />已經過了</h1>
+    <h1>距離台灣麥當勞上次爭議發生已經過了</h1>
 
     <div class="panel">
       <div class="timer-row" role="timer">
