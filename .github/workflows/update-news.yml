@@ -1,0 +1,28 @@
+name: 每日更新新聞
+
+on:
+  schedule:
+    - cron: '23 2 * * *'   # 每天 10:23（台灣時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/test_fetch_news.py
+      - run: python scripts/fetch_news.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add incidents.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: 自動更新新聞 $(TZ='Asia/Taipei' date +'%Y-%m-%d %H:%M')"
+          git push

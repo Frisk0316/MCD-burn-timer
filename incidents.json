@@ -1,0 +1,525 @@
+{
+  "last_updated": "2026-12-29T13:56:01+08:00",
+  "incidents": [
+    {
+      "date": "2026-12-27",
+      "title": "土城門市員工遭潑飲料，主管道歉方式惹議",
+      "desc": "據報導，一名顧客不滿員工在旁更換垃圾袋而潑灑飲料，現場主管向顧客道歉並補送飲料，處理方式引發批評。公司表示嚴厲譴責此類行為，並由律師陪同代員工提告。",
+      "keywords": [
+        "潑",
+        "土城",
+        "奧客",
+        "垃圾袋",
+        "主管"
+      ],
+      "sources": [
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612280049.aspx"
+        },
+        {
+          "label": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261228/3295756.htm"
+        },
+        {
+          "label": "三立新聞",
+          "url": "https://www.setn.com/news/1962669"
+        },
+        {
+          "label": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5685961"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "title": "台南門市牛肉排未熟申訴",
+      "desc": "據報導，一名消費者稱吃到未熟牛肉排後身體不適就醫，並認為公司提出的 4,000 元慰問金缺乏誠意。公司表示第一時間已致歉，並要求門市遵循標準作業程序、加強管理與訓練。",
+      "keywords": [
+        "生牛肉",
+        "生肉",
+        "4千",
+        "4000"
+      ],
+      "sources": [
+        {
+          "label": "ETtoday",
+          "url": "https://www.ettoday.net/news/20261028/3262426.htm"
+        },
+        {
+          "label": "TVBS",
+          "url": "https://news.tvbs.com.tw/life/4042543"
+        },
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20261028702065-431401"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "title": "飲料疑混入管線清潔用水",
+      "desc": "據報導，一名消費者稱飲料有氯味、飲用後不適就醫，店家事後告知當天進行管線清潔。公司就此致歉，並說明是飲料機例行維護後未妥善清潔所致。",
+      "sources": [
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20260915700825-431401"
+        },
+        {
+          "label": "民視財經網",
+          "url": "https://finance.ftvnews.com.tw/news/detail/2026916F03M1"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "title": "兩款蝦堡開賣一天即停售",
+      "desc": "公司宣布，進口蝦排經自主抽驗檢出硝基呋喃代謝物，不符食品法規標準，兩款蝦堡全台停售並提供退款。",
+      "sources": [
+        {
+          "label": "公視新聞",
+          "url": "https://news.pts.org.tw/article/822201"
+        },
+        {
+          "label": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9688967"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-12",
+      "title": "新竹門市雞塊未熟申訴",
+      "desc": "據報導，有消費者在社群發文稱買到內部未熟的雞塊。公司致歉並表示將加強餐廳管理與人員訓練；新竹縣衛生局派員稽查，要求落實教育訓練。",
+      "sources": [
+        {
+          "label": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5277280"
+        },
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20251213700491-431401"
+        },
+        {
+          "label": "壹蘋新聞網",
+          "url": "https://news.nextapple.com/life/20251213/E5D96CB0A42C843E9CE6E7C809AD68DE"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-26",
+      "title": "台中門市內用杯飲料申訴",
+      "desc": "據報導，有消費者稱以內用杯飲用飲料後不適就醫，家屬質疑清潔劑殘留。公司表示清潔用品皆符合法規、設備與操作正常；報導當時，台中市食安處稽查暫無查獲違規。",
+      "sources": [
+        {
+          "label": "公視新聞",
+          "url": "https://news.pts.org.tw/article/783329"
+        },
+        {
+          "label": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5258842"
+        },
+        {
+          "label": "NOWnews",
+          "url": "https://www.nownews.com/news/6758409"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-24",
+      "title": "內用杯杯口污垢疑慮",
+      "desc": "據報導，有網友稱以紙巾擦拭內用杯杯口後出現黑色污漬，引發清潔疑慮。公司隨後對外說明內用杯的材質與清洗流程。",
+      "sources": [
+        {
+          "label": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9159507"
+        },
+        {
+          "label": "NOWnews",
+          "url": "https://www.nownews.com/news/6757447"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-14",
+      "title": "外送杯蓋改紙封膜，網友抱怨易灑",
+      "desc": "據報導，部分外送飲料的杯蓋改為紙封膜，有顧客反映飲料灑滿紙袋。公司回應仍在測試階段，將依顧客回饋評估調整。",
+      "sources": [
+        {
+          "label": "NOWnews",
+          "url": "https://www.nownews.com/news/6706860"
+        },
+        {
+          "label": "TVBS",
+          "url": "https://news.tvbs.com.tw/life/2931887"
+        },
+        {
+          "label": "華視新聞",
+          "url": "https://news.cts.com.tw/cts/life/202507/202507152492512.html"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-13",
+      "title": "中和門市漢堡夾入蛋殼",
+      "desc": "據報導，消費者外送訂購的早餐漢堡中出現完整蛋殼。公司承認作業疏失並致歉，新北市衛生局表示將派員稽查。",
+      "sources": [
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202504130164.aspx"
+        },
+        {
+          "label": "工商時報",
+          "url": "https://www.ctee.com.tw/news/20250413700571-431401"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-14",
+      "title": "聯名活動上市前一晚取消",
+      "desc": "職場性騷擾防治爭議延燒期間，原訂隔日開跑的卡通聯名活動臨時取消。公司再度致歉，表示會以具體行動負起應有責任。",
+      "sources": [
+        {
+          "label": "自由電子報",
+          "url": "https://playing.ltn.com.tw/article/30721"
+        },
+        {
+          "label": "食力",
+          "url": "https://www.foodnext.net/news/newsnow/paper/6471048784"
+        }
+      ]
+    },
+    {
+      "date": "2024-12-24",
+      "title": "職場性騷擾防治責任爭議",
+      "desc": "公司對一起員工申訴案的處理方式引發抵制聲浪。台北市勞動局認定公司未採取有效的糾正及補救措施，依《性別平等工作法》裁罰 100 萬元；公司致歉，承認處理不夠即時、周延。刑事部分，檢方兩度不起訴，2026 年 5 月經高檢署發回續行偵查；本站未確認後續結果，當事人應受無罪推定。",
+      "sources": [
+        {
+          "label": "中央社（公司致歉）",
+          "url": "https://www.cna.com.tw/news/asoc/202501020181.aspx"
+        },
+        {
+          "label": "公視新聞（裁罰與監院糾正）",
+          "url": "https://news.pts.org.tw/article/819197"
+        },
+        {
+          "label": "中央社（再獲不起訴）",
+          "url": "https://www.cna.com.tw/news/asoc/202603050070.aspx"
+        },
+        {
+          "label": "聯合新聞網（發回續查）",
+          "url": "https://udn.com/news/story/7317/9482323"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-21",
+      "title": "動漫聯名卡公關品發放爭議",
+      "desc": "據報導，公司將動漫聯名卡包作為公關品送給網路創作者，部分受贈者被批評不熟悉作品，引發粉絲不滿。公司其後加辦卡片收藏冊抽獎。",
+      "sources": [
+        {
+          "label": "Newtalk",
+          "url": "https://newtalk.tw/news/view/2024-10-21/941128"
+        },
+        {
+          "label": "數位時代",
+          "url": "https://www.bnext.com.tw/article/80970/hunterxhunter-mcdonald"
+        },
+        {
+          "label": "NOWnews",
+          "url": "https://www.nownews.com/news/6559361"
+        }
+      ]
+    },
+    {
+      "date": "2021-06-11",
+      "title": "外送客戶個資外洩",
+      "desc": "公司公告，未經授權的第三方侵入全球網路系統，台灣部分外送客戶的電子郵件、電話與地址等資料遭竊取，不含財務資料。公司致歉並通報主管機關。",
+      "sources": [
+        {
+          "label": "TVBS",
+          "url": "https://news.tvbs.com.tw/life/1527513"
+        },
+        {
+          "label": "iThome",
+          "url": "https://www.ithome.com.tw/news/145009"
+        }
+      ]
+    },
+    {
+      "date": "2019-01-18",
+      "title": "廣告准考證國籍欄風波",
+      "desc": "台灣麥當勞廣告中的准考證國籍欄寫有「台灣」，遭部分中國網友揚言抵制。中國麥當勞的經營商表示遺憾；該公司與台灣麥當勞為不同經營者。",
+      "sources": [
+        {
+          "label": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/201901190042.aspx"
+        },
+        {
+          "label": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2019/01/20/2003708291"
+        }
+      ]
+    },
+    {
+      "date": "2018-01-23",
+      "title": "台中門市員工連續出勤爭議",
+      "desc": "據報導，台中一間門市遭投訴讓員工連續上班。公司表示經查確有員工因人力因素連續工作超過 6 天；台中市勞工局調查發現有人連續出勤 8 至 9 天，違反《勞動基準法》。",
+      "sources": [
+        {
+          "label": "公視新聞",
+          "url": "https://news.pts.org.tw/article/383531"
+        },
+        {
+          "label": "TVBS",
+          "url": "https://news.tvbs.com.tw/life/857449"
+        }
+      ]
+    },
+    {
+      "date": "2016-05-23",
+      "title": "「歹勢篇」廣告遭醫界批評",
+      "desc": "廣告描述家屬對醫師口出惡言後以咖啡致歉，被批評淡化醫療暴力。公司表示無此意圖，並將影片下架。",
+      "sources": [
+        {
+          "label": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/1708525"
+        },
+        {
+          "label": "Cool3c",
+          "url": "https://www.cool3c.com/article/106628"
+        }
+      ]
+    },
+    {
+      "date": "2016-03-07",
+      "title": "出櫃題材廣告遭部分團體抵制",
+      "desc": "咖啡廣告描述兒子向父親出櫃，有團體發起抵制；報導同時指出，網路上的回應以正面居多。",
+      "sources": [
+        {
+          "label": "Global Voices",
+          "url": "https://globalvoices.org/2016/03/07/mcdonalds-ad-featuring-a-man-coming-out-to-his-father-goes-viral-in-taiwan/"
+        },
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2016/03/08/mcdonalds-mccafe-gay-ad-watch/"
+        }
+      ]
+    },
+    {
+      "date": "2013-06-26",
+      "title": "高雄門市請唐氏症顧客離開",
+      "desc": "據報導，高雄一間門市要求一名唐氏症顧客離開，引發身心障礙團體抗議。公司高層公開致歉，但否認歧視；主要團體隨後接受道歉。",
+      "sources": [
+        {
+          "label": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/society/201306260028"
+        },
+        {
+          "label": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2013/06/28/2003565857"
+        }
+      ]
+    },
+    {
+      "date": "2009-06-22",
+      "title": "炸油品質爭議",
+      "desc": "台北縣抽驗速食店炸油，麥當勞部分門市酸價不合格，公司致歉並導入試紙檢測。其後的含砷檢驗結果引發檢驗方法與實驗室認證爭議，縣府曾據以裁罰，刑事部分則由檢方以罪嫌不足簽結。",
+      "sources": [
+        {
+          "label": "食力（事件回顧）",
+          "url": "https://www.foodnext.net/science/knowledge/paper/5470610182"
+        },
+        {
+          "label": "公視新聞（簽結）",
+          "url": "https://news.pts.org.tw/article/142040"
+        },
+        {
+          "label": "行政院",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/71a4d94f-22dc-4aa4-b483-3ca6bbe98ac8"
+        }
+      ]
+    }
+  ],
+  "recent_news": [
+    {
+      "date": "2026-12-29",
+      "title": "麥當勞內錄影逼道歉！母獲免單帶女兒離開",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmbnR4aWpoVXFIek8tSklFV0thc1poYy1iTjdOWTBzWnRsWjZTN0hnTW9GTEdmdWJtN3gyQ0pUNkZpSkREajdQTDdHbTlZYWt2alM5VldHN1hHTmpr?oc=5",
+      "source": "鏡週刊Mirror Media"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "麥當勞員工遭潑！主管道歉賠飲料挨轟　他逆風挺：以為吃素的？",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IaV9BMkM4SkVkUV9hVzl2Nkw3UlVJOTg1bGw4cU92OVlUMG9CRXFRTmZlZktaLVZKMWRuTlg0bW56aFBoSC1nSNIBTEFVX3lxTE9GLVZfNUhJemdiYk8yWkd1SU9INFN5ajk5ZDN3UkM2UkJENUE5REhjNVhSUHVLWmRuaUNjekN6VGlvbDJGT1dkcElKUUU?oc=5",
+      "source": "三立新聞"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "麥當勞潑飲料惹議！甜滿老闆霸氣喊「早就架到旁邊」 網笑：想看顏清標",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UaFlGdjZLUmZyUk83WGtQMEljTXUxVXpkRmRXcTQxWER6dVNRdFcxUjhUUF9ZcDV4Q0M3WEx6QW51aHlGallTUjF1WjFnUDJQZjJqUVRaM0R1OEQyTjU4aGdiNFhuRGphSVpEOTk3SldhdUNmN0F5aVhGRllycjA?oc=5",
+      "source": "壹蘋新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "土城麥當勞店員遭潑飲料，主管道歉送飲品惹議！前星巴克奧客下場曝，台灣雇主沒做10事恐挨罰",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GTDZONVpmb0o0N19PNzc2R2FHS182bnk5ZWFjYU9zM01FTXRCdVNuWFY5OGJ4UG5xYzBfcXJVRXA2NkI5ODdVRDBWSF91V3M?oc=5",
+      "source": "城市學"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞潑飲料男疑道歉！又嗆這句秒刪文 網全炸鍋",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzNHZkcG9vU2lyMTdwZHZoODBvS25FQnRYMW9BWU92SndhWm1WbmRMOEV2bnRCUGtqTlNxWHkxUy0tT0MyWFBBd1lVTDFELVdab0FUbEJ3?oc=5",
+      "source": "東森新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "自稱麥當勞潑飲料男發文道歉又開嗆網友！無辜店家遭波及 業者急澄清",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11Z1RqSVh1bUJxMkx1V3A3MW84TzYwbHVzQ1JYd1RHVi1UOGtVSUpwZE9hMVVNZWE0Vy1LTmdoc1Y2UXM0bHg3dHhvUGhyRDc2OWVVT1FydERidzV6?oc=5",
+      "source": "聯合新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞主管道歉被罵翻「當下為何不報警？」　前員工揭殘酷現實",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uaTF0djJyOTM4eEZ6SXdjZHpMZUgtQmV0QjhiMmN1QkJZam1jeFJSLUhsUE1TNGFYNkNQNklQbXBzVEp1a05lSlBuU1hxSVQwU3V5ZVhJU3d0d3hlNkHSAUtBVV95cUxNRXlHckpPUGlzcXB6MHRFZFR5d3A3aFBYWXMwbVUyaWxTOHRTUEdNa0poVGw3TVBxYjVmUVNuOGprMElKSHI4bmtZSnc?oc=5",
+      "source": "ETtoday新聞雲"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "一杯飲料潑出麥當勞制度！經理賠償+道歉也被罵 前員工招了內幕 | 新奇網搜 | 生活",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HdzQyZ1hMbGRBdnVXTnRENk1Xb3FmUnRzbEFzeExpVXBXYXV1VkNKRHFOeHJlNU1yVDhsbDZrWEk4R1R1NmpfMmdUOHI?oc=5",
+      "source": "NOWnews今日新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞員工遭客人潑水、主管竟向客人道歉！律師：主管也可能涉及違法",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBndlJHWXFDbWdXbE1Tcl9HdF9oeXFDUEo1QThrS3QxZGhEV2tjZE5TVE0wTGVXcnBmWTBHUkNXTEFJdEI2dUlMQ0JoUmFsdW1RZUptLW9BRml5UlU?oc=5",
+      "source": "Newtalk新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "土城麥當勞男子朝員工潑飲料 主管道歉補送一杯惹議 員工遇暴力 雇主有哪些法定責任",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTEJBSmNvZi1IUUFxVl9TY1NDcmJfWnFBaXl4VnkwUzNqWmRKMFlrbWpZbjYtbl91ZmIwT0VTYTdnOWpGN05GeGpwazY2RmxHZVFiRnpRUGVvRlJsSWlQVEM4dk9RdGRvbXlBNVdZMTE2endGOHRmVUVIbUp4RWg2YkNPcHdNblFfOFJ5RlVQc1hIZ0l5dXpmbW5oQ3FuOC1tSTR4eW1n?oc=5",
+      "source": "報新聞 Mega News"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞主管道歉惹議　速食店曝「糾紛SOP」：顧客失控就報警",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fSW1iMURlbDFMZWtzY3I0LTlMemdyN29seDhMOG9WT1NRdXo3akRNdjl1U0ZCYW5QRzE1amNXN3p6YjVDc1pJRkhpRjFsM2szdmFScXcyRUZNMW1EREHSAUtBVV95cUxOdkEyTGh3LXlKRkllOXlUbFltd3U2X0ppU0FTY2U5eC1pOHdxTGRGRVNGdU8zMkhjdVcyT2hzTFFXRVExS090OHVzRzA?oc=5",
+      "source": "ETtoday新聞雲"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞潑飲料風波！主管道歉被罵翻「養壞奧客」　前員工揭無奈現實",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QZGI3WDY1S2NsanRSVExzUmIxcG1YanBFWnhJSFAzZ2ZzRk1QLUNQWXlCTHlKaVp5TTVRZl9la2lnLWpMdk1IZdIBTEFVX3lxTE9xYi1JalRhbkZHY1VsWWhXWG94VW83cFBmYzRRSDc0LW5sN3ZmS3ZCdkF2WFVXbUZEcFlZRHpUXy0tTjNFOFN5US1lOF8?oc=5",
+      "source": "三立新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "男當女兒面潑麥當勞店員飲料「主管道歉賠一杯」 呂秋遠心寒：免費幫你告",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Pd3habzdfMFVCUXBSc2lBanVyR2dRbHFQVnRSd1U1MkFKYjNHTWVKUEtyYmowcmJTM3lnWnpYRHlDSW5aWUlaNENFZUFzd0M0Z2s1YmR2VGpYWHc?oc=5",
+      "source": "Newtalk新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞店員遭客潑飲料！主管還賠償道歉 最新官方回應、始末速看 | 新奇網搜 | 生活",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85VnJsNUZFbFpiTFc1Ynl3LVZCWFNoc2tqN0M3bkhIOHpSRTNHem1RWDd4eFRQSUJ4YnhSTnRFS0swSDliTUg5OHdQM2w?oc=5",
+      "source": "NOWnews今日新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞員工遭客人潑飲料！經理竟道歉賠罪 呂秋遠喊心寒：免費助告",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwd1ZWdWtWMU5lckd4ZnNjU0pWYkVtLXVMY1M0TUlLeXJNRkhjV25QRlFFN1ZjX3BkeVhMQlNnWVl1ZTg5S2dXVElldERsODRSWUdORl9nM0NBd1pwTXVRdUxjZldQSUFoT3gxSFBSYlhIQQ?oc=5",
+      "source": "聯合新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞店員遭潑飲料！主管道歉挨轟 他逆風挺：以為吃素的？",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ubXd6UXNuSnQxRnJhSE1wczhKNWVKbjZQYnpiWERXMWNHNzJOS29LWkZaQ3lNS2I1RDlteWVfTG9NX193M0RPbGdjMlY3VVdVajN6dg?oc=5",
+      "source": "東森新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "奧客潑員工飲料、經理歉賠罪惹議 麥當勞出手告兩罪",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10MmtpRERHVzlKNkx6dEw4RWxlZ2g2dXY3d2hhTmZ4M2JIZzcyY3F0d1lEN3ZoWkhmZzdMSFBfWGpVaHZqZnBuVmZ0eEd5MDUxMVJMakpIS2czTzNKOWRLVmxhTDNiS3V3MHFGNTVFcHMzZWlvZ3hXOVp3Z2FoZ0k?oc=5",
+      "source": "壹電視"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞員工遭男客怒吼潑飲料！主管道歉「遭網問為何不報警」員工揭1殘酷現實",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHemR4MTlaWmRYbnFHNHgwVWFSUkY5R2JfMl9xeG5Eb3hfOXlneXRDWkpMYVdnYXk5SENUMnpXcWs3eGpHaVcwMkxEQ09FZWZBSkdBUThTOTJEWUxidG5Ddw?oc=5",
+      "source": "民視新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞男客潑店員飲料！主管致歉「補一杯」網炸鍋官方回應了",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzZi1LXzdMZUtHYnpfNlJCUVBWazloSFh2LWdGZ2d3QjNBYjQ0Y1lfaXg5SVpydW5mQXZwZnM2aGM1RXNjcGZwUWE2WWFDbU0?oc=5",
+      "source": "TVBS新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞爆糾紛！男在女兒面前「怒潑員工飲料」　主管道歉補償一杯網炸鍋 | 生活 | CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFZWRpSDFkaGE3MWtqdWtEOG9qZFgtRVFqWnpiaV9wdW45RTd3YzBSWjJkZS1YVTFwSmF4LVFfVlpLWHpJZVIwaU8tb2R3MTTSAVRBVV95cUxNLU1DUnF3MmVVNjIzbE9VcTRGckpZeG1rQ0E0aFh3TUpBMm5wSjBsZ2NlRFZvODlaXzlUalVPaTJrcS1fcHEzMC1oM0xTaGREaXFsV2g?oc=5",
+      "source": "CTWANT"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "員工遭潑飲料！麥當勞主管「道歉還賠一杯」 呂秋遠怒：免費幫告 | 新奇網搜 | 生活",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VMDhUX3k4SjRnUk9Demp6RWVzMWNPZnRrOVo4RmNibV9ON2MtNkZBcDFhcGdHNWpIWDFQY2lteWc0eVgwNkgxTktIUU4?oc=5",
+      "source": "NOWnews今日新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞經理狂向奧客道歉 餐飲主管曝心酸：超有PTSD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKb3F1ZGNMR1M3QmR0d0hsR0dGU3hrWDhuclAxYS0ydE9iOFRMenNRdUJyUFhINkJOU0tyNDJiQzBqS1N3aEk0bXo4dG5YUlItMkRKajA4UWlBQTdEeFR1WDVEX2tPcWl3VDRUUldB?oc=5",
+      "source": "中時新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞主管「安撫潑飲料男」挨轟他3原因逆風挺：不是吃素的- 生活",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UN3lNMUh3eXRPSk1RV0ZkeHBzakI3OHNmR2NyYnVuaEcxR1lVcnBscGZDUktueWxueUF2Q3Q1QW5IMlRGWFpRZV9WTDl6UVV0RzVHRDB1NTR5b3FBc0lGQUlPMjNyamM5bUpFSlJB?oc=5",
+      "source": "中時新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "店員收垃圾被客潑飲料 麥當勞經理還賠償惹議",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EdVZaQjZSVnJFM004cWVsR3hPd1hsMHdZeGNfRlZQeDRzUUM0QnBDS0RLTk15eTlzRzNSdmQ3b0ZYMUVwV0x6dTFBOA?oc=5",
+      "source": "NOWnews今日新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "麥當勞主管「沒報警」惹議前麥胞揭殘酷現實：別一昧指責- 生活",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVJuODR5OG5hYmRjTEUtenc0eEgwamVKTzNkWEtwOXdfejRuajZ6R1BJdkJiR2ZfMTJXdGdJYWNuYnJCclY2bVpRTU16MWJJc29jZEcxcTdvS1o5VFZSUkh1NnBqTmJHbmJvck01RGI3b0JqMFk2WHpVNjF5czhxUWlkVGdyaTEySkZCNVc1WQ?oc=5",
+      "source": "中時新聞網"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "土城麥當勞男子朝員工潑飲料 主管道歉補送一杯惹議 員工遇暴力 雇主有哪些法定責任",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNUEdvNEU5YklOaFl6VHRBN0d2U3V2NE1WSFNLVUlCNHk3cmg4TURBVy1WNUZIT05yRGQ2T2pheUVuWFVsdDdLOVNFOEI1U2E3MkNqQ0RUYktpcldOTUhCajJkUHFxNFdDZ2hhWGtlYXFyck1xU0xJYWZ1Q2VENUhJd1Jyb1l5Z1c5YUVuY2RFQ2hXNnV5d2VkdzVOMHhING5xWGxMTlp0b2psOTZsZW5xaEZzLU1JSjRVellvbDN1OTFRVTlqSU5iSHNvbmRYX2gtU1VTREQyenR5LXhOVE9JekpJVDhzREdNRkN2WE5xakVuYWhsVDJrT010SmtWVm5sem9vVFZQS2ZRbUMySWlmZ2xybFZoYmVhUHpoUU1YclVsVl9oQVlMb1Z5WUZvRUs2MUJXdk9GcVYxT2dwS2Y4TlN4Y2J2UVkzbDNYVmJIZGNpdzVvMWllcUt4b0M5UFlSREpMWnc0eS1LQWpPN3FEUHhreVRqd1BBUmplMEo1ODNJVG94cHJZ?oc=5",
+      "source": "行銷人"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "男當女兒面潑麥當勞店員飲料「主管道歉賠一杯」 呂秋遠心寒：免費幫你告",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10M3VVb2FGM0pmd3RFdGx3WWpabGR0a3BrVHNEdGsyUHJpYnVHNGhaWHhYcnkzUXpkcENVOWtiUWtsT29ETGN1Q1JiNmI?oc=5",
+      "source": "Newtalk新聞"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "收垃圾嚇到女兒？ 父怒潑麥當勞店員飲料 主管竟道歉補飲料引公憤",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0Y0txbU5aUmlrU2l3UndZLThCZFJNVG1na3VVTkxMVUVFcnNCenV1NEgxTHhJR2RrMXNOckluQXZSYWhmaEFXNXliNnA5R0lILVBzQUVja3dXY29zWXN6Y0hPODlIdlMwSzFfM01zZTMzcGlqT2pHS09pVTdCenM?oc=5",
+      "source": "壹電視"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "麥當勞火爆衝突！男在女兒面前「飲料潑員工」　主管補送一杯道歉",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUm92YmFnMmNQNHpHbm03dzZMSDZGenllV180cnlBMEJrUFlnZzdKaUlWSVl3YmQzWElvNHpzQ1BUQmJvM2Z0MnpPZWlTQ2ZmV3dKZU43RU5uQ2F0aFHSAUtBVV95cUxPejlMRFc1ZWdiYTZWVUVCT08zUVF2U254ZGNucFVlZmFLdDBMOEdZa2RaZ3lOUzRMeXQ0aWdXN2t3Z0pVVGE2Tjd3X2c?oc=5",
+      "source": "ETtoday新聞雲"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "麥當勞爆氣「爸在女兒前怒潑員工飲料」！主管道歉賠一杯網怒了- 生活",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LOC1BN2s2YXh1ZzlfOFJ0RUlQTVp1ZFB0Q0YwekVBMWdhelNlQ2hhTWdyU0tXdGVZZlpkQVJYTDlyc3lvdjltei11bS1kZUJsLVNyYmplazZYVjloTWRiWm8xckdUelpmQlJmSm93?oc=5",
+      "source": "中時新聞網"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>麥當勞炎上計時器（非官方）</title>
+  <meta name="description" content="非官方網站：依公開新聞報導，統計台灣麥當勞距離上次輿論爭議過了多久。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+TC:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+  <style>
+    /* 刻意避開紅黃配色，不仿官方識別 */
+    :root {
+      --bg: #0b0d10;
+      --surface: #12151a;
+      --border: #232830;
+      --fire: #ff7a45;
+      --fire-dim: #7d3a20;
+      --ice: #7cc7e8;
+      --text: #e6e9ed;
+      --muted: #8b95a1;
+      --green: #3fbf87;
+      --mono: 'Share Tech Mono', monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans TC', sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--ice); }
+    a:focus-visible { outline: 2px solid var(--ice); outline-offset: 2px; }
+
+    .notice {
+      background: var(--fire-dim);
+      color: #fff;
+      text-align: center;
+      font-size: .8rem;
+      padding: .5rem 1rem;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3.5rem 1.25rem 3rem;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: clamp(1.7rem, 5vw, 2.8rem);
+      font-weight: 900;
+      letter-spacing: .06em;
+      margin-bottom: 2rem;
+    }
+
+    .tail {
+      text-align: right;
+      font-size: clamp(1.4rem, 4.5vw, 2.3rem);
+      font-weight: 900;
+      letter-spacing: .06em;
+      margin-top: .8rem;
+    }
+    .tail span { color: var(--fire); }
+
+    /* ── 計時面板 ── */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--fire);
+      padding: 2.2rem 1.25rem 1.5rem;
+    }
+
+    .timer-row { display: flex; justify-content: center; gap: clamp(.4rem, 2vw, 1rem); }
+    .unit-block { text-align: center; }
+
+    .digit {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.3rem, 11vw, 5.4rem);
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+      background: #191d24;
+      border: 1px solid var(--border);
+      padding: .12em .2em .06em;
+      min-width: 2.4ch;
+    }
+
+    .unit-label, .total { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
+    .total { text-align: center; margin-top: 1.2rem; }
+    .total span { color: var(--green); font-family: var(--mono); }
+
+    .info-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+      margin-top: 1.5rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--border);
+    }
+    .info-strip dt { font-size: .75rem; color: var(--muted); }
+    .info-strip dd { font-size: .92rem; font-weight: 700; }
+    .danger { color: var(--fire); }
+    .warning { color: var(--ice); }
+    .safe { color: var(--green); }
+
+    /* ── 清單 ── */
+    section { margin-top: 2.8rem; }
+    h2 {
+      font-size: 1rem;
+      letter-spacing: .08em;
+      padding-bottom: .5rem;
+      margin-bottom: .9rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .hint { font-size: .8rem; color: var(--muted); margin-bottom: .9rem; }
+
+    .entry {
+      display: grid;
+      grid-template-columns: 6.2rem 1fr;
+      gap: .2rem 1rem;
+      padding: .9rem 1rem;
+      background: var(--surface);
+      border-left: 3px solid var(--fire-dim);
+      margin-bottom: .5rem;
+    }
+    .entry:first-child { border-left-color: var(--fire); }
+    .entry time { font-family: var(--mono); font-size: .85rem; color: var(--fire); padding-top: .15rem; }
+    .entry h3 { font-size: .95rem; }
+    .entry p { font-size: .86rem; color: #b6bec8; margin-top: .25rem; }
+    .badge {
+      display: inline-block;
+      font-size: .7rem;
+      font-weight: 400;
+      color: var(--ice);
+      border: 1px solid var(--ice);
+      padding: 0 .4rem;
+      margin-left: .4rem;
+    }
+
+    .sources { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
+    .sources a {
+      font-size: .76rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: #191d24;
+      padding: .15rem .55rem;
+    }
+    .sources a:hover { border-color: var(--ice); }
+
+    .news { border-left-color: var(--border) !important; padding: .55rem 1rem; }
+    .news time { color: var(--muted); }
+    .news a { font-size: .86rem; text-decoration: none; }
+    .news a:hover { text-decoration: underline; }
+    .news small { color: var(--muted); margin-left: .4rem; }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--border);
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    footer p { margin-bottom: .6rem; }
+
+    @media (max-width: 480px) { .entry { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="notice">非官方網站，與麥當勞公司及其在台經營者無任何關聯，亦未獲其授權或贊助</div>
+
+  <main>
+    <h1>台灣麥當勞已經有</h1>
+
+    <div class="panel">
+      <div class="timer-row" role="timer">
+        <div class="unit-block"><div class="digit" id="days">---</div><div class="unit-label">天</div></div>
+        <div class="unit-block"><div class="digit" id="hours">--</div><div class="unit-label">時</div></div>
+        <div class="unit-block"><div class="digit" id="minutes">--</div><div class="unit-label">分</div></div>
+        <div class="unit-block"><div class="digit" id="seconds">--</div><div class="unit-label">秒</div></div>
+      </div>
+      <p class="total">共計 <span id="total">—</span> 秒</p>
+
+      <dl class="info-strip">
+        <div><dt>上次炎上日期</dt><dd class="danger" id="last-date">—</dd></div>
+        <div><dt>上次事件</dt><dd id="last-event">—</dd></div>
+        <div><dt>目前狀態</dt><dd id="status">載入中…</dd></div>
+      </dl>
+    </div>
+    <p class="tail">沒有被<span>炎上</span>了</p>
+
+    <section>
+      <h2>歷次炎上事件</h2>
+      <p class="hint">「炎上」指公司或其處理方式受到多家媒體報導的公開批評，不代表公司有違法或過失。清單依可查證的公開報導整理，可能有遺漏。</p>
+      <div id="incidents"></div>
+    </section>
+
+    <section id="news-section" hidden>
+      <h2>近期相關新聞</h2>
+      <p class="hint">由程式依關鍵字自動蒐集，未經人工查證；標題為各媒體所下，不代表本站立場。</p>
+      <div id="news"></div>
+    </section>
+
+    <footer>
+      <p><strong>免責聲明：</strong>本站為個人製作的評論與統計網站，非商業用途。「麥當勞」為其權利人之商標，此處僅用於指稱報導對象。事件摘要依所附報導撰寫，後續發展請以原始報導、主管機關及司法機關公告為準。</p>
+      <p><strong>更正或下架：</strong>內容如有錯誤、已有新進展，或涉及您的權益，請<a id="contact" href="#" hidden>到 GitHub 提出 Issue</a><span id="contact-text">聯絡網站維護者</span>，確認後會更正或移除。</p>
+      <p>計時以台灣時間事件當日 00:00 起算｜資料更新：<span id="updated">—</span></p>
+    </footer>
+  </main>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    const pad = (n, len = 2) => String(n).padStart(len, '0');
+    let start = null;
+
+    function tick() {
+      if (start === null) return;
+      const s = Math.max(0, Math.floor((Date.now() - start) / 1000));
+      const days = Math.floor(s / 86400);
+      $('days').textContent = pad(days, 3);
+      $('hours').textContent = pad(Math.floor(s % 86400 / 3600));
+      $('minutes').textContent = pad(Math.floor(s % 3600 / 60));
+      $('seconds').textContent = pad(s % 60);
+      $('total').textContent = s.toLocaleString('zh-TW');
+      const [cls, text] = days <= 3 ? ['danger', '🔥 炎上中']
+        : days <= 14 ? ['warning', '△ 餘波盪漾'] : ['safe', '✓ 平安無事'];
+      $('status').className = cls;
+      $('status').textContent = text;
+    }
+
+    // 標題來自外部新聞，一律用 textContent，不用 innerHTML
+    function el(tag, text, cls) {
+      const node = document.createElement(tag);
+      if (text) node.textContent = text;
+      if (cls) node.className = cls;
+      return node;
+    }
+    function link(text, url) {
+      const a = el('a', text);
+      if (/^https:\/\//.test(url)) a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener nofollow';
+      return a;
+    }
+
+    function incidentEntry(inc) {
+      const box = el('article', '', 'entry'), body = el('div');
+      const h3 = el('h3', inc.title);
+      if (inc.auto) h3.append(el('span', '自動偵測・未經查證', 'badge'));
+      const srcs = el('div', '', 'sources');
+      srcs.append(...inc.sources.map(s => link(s.label, s.url)));
+      body.append(h3, el('p', inc.desc), srcs);
+      box.append(el('time', inc.date), body);
+      return box;
+    }
+    function newsEntry(item) {
+      const box = el('article', '', 'entry news'), body = el('div');
+      body.append(link(item.title, item.url), el('small', item.source));
+      box.append(el('time', item.date), body);
+      return box;
+    }
+
+    async function load() {
+      try {
+        const res = await fetch('incidents.json', { cache: 'no-cache' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const incidents = data.incidents.filter(i => !i.rejected)
+          .sort((a, b) => b.date.localeCompare(a.date));
+        start = Date.parse(`${incidents[0].date}T00:00:00+08:00`);
+        $('last-date').textContent = incidents[0].date;
+        $('last-event').textContent = incidents[0].title;
+        $('incidents').replaceChildren(...incidents.map(incidentEntry));
+        $('news').replaceChildren(...data.recent_news.slice(0, 20).map(newsEntry));
+        $('news-section').hidden = !data.recent_news.length;
+        $('updated').textContent = data.last_updated.slice(0, 16).replace('T', ' ');
+        tick();
+      } catch (e) {
+        console.error(e);
+        $('status').textContent = '資料載入失敗，請重新整理';
+      }
+    }
+
+    // 部署在 GitHub Pages 時，自動連到該 repo 的 Issues
+    if (location.hostname.endsWith('.github.io')) {
+      const user = location.hostname.split('.')[0];
+      const repo = location.pathname.split('/')[1] || location.hostname;
+      $('contact').href = `https://github.com/${user}/${repo}/issues`;
+      $('contact').hidden = false;
+      $('contact-text').hidden = true;
+    }
+
+    setInterval(tick, 500);
+    load();
+  </script>
+</body>
+</html>
